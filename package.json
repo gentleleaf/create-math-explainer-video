@@ -1,0 +1,14 @@
+{
+  "name": "create-math-explainer-video-dev",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Development dependencies for the create-math-explainer-video Codex skill",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "katex": "^0.16.22",
+    "playwright": "^1.54.0"
+  }
+}

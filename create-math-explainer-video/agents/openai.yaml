@@ -1,0 +1,4 @@
+interface:
+  display_name: "数学题可视化视频"
+  short_description: "将任意数学题生成统一排版、自然配音的可视化讲解视频"
+  default_prompt: "Use $create-math-explainer-video to turn this math problem into a polished Chinese explainer video."
